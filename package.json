@@ -27,5 +27,8 @@
   },
   "jest": {
     "preset": "react-native"
+  },
+  "resolutions": {
+    "**/fbjs-scripts/cross-spawn": "6.0.10"
   }
 }
